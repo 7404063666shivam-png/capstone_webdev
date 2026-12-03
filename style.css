@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fafc;
+    color: #142d4e;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+    background: white;
+    align-items: center;
+}
+
+nav span {
+    color: orange;
+}
+
+nav a {
+    text-decoration: none;
+    color: #142d4e;
+    margin: 10px;
+}
+
+.hero {
+    background: linear-gradient(#142d4e99, #142d4e99),
+    url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600") center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.search {
+    background: white;
+    padding: 15px;
+    margin: 25px auto;
+    display: flex;
+    gap: 10px;
+    max-width: 600px;
+}
+
+input, select, button {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button {
+    background: #e9a23b;
+    color: rgb(160, 13, 13);
+    cursor: pointer;
+}
+
+section:not(.hero) {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #ddd;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3, .card p {
+    margin: 15px;
+}
+
+.card button {
+    background: #142d4e;
+}
+
+.card button.active {
+    background: #e9a23b;
+}
+
+#about {
+    background: #eaf0f6;
+}
+
+footer {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
